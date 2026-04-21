@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import ProductCard from "../product/ProductCard";
-import Button from "../ui/Button";
+import { ProductCard } from "../product/ProductCard";
+import { Button } from "../ui/button";
 
 import { PRODUCTS } from "@/lib/data";
 
@@ -31,8 +31,7 @@ const FeaturedProducts = () => {
           {PRODUCTS.map((product) => (
             <ProductCard
               key={product.id}
-              {...product}
-              onAddToCart={() => console.log(`Added ${product.name} to cart`)}
+              product={product as any}
             />
           ))}
         </div>
